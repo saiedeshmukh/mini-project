@@ -1,2 +1,2 @@
-# bycycle price card
+# bicycle price card
 cpp 
